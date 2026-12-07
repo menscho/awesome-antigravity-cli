@@ -53,3 +53,4 @@ Antigravity CLI shares the same agent harness as Antigravity 2.0 and supports Ag
 ## Utilities
 
 - [antigravity-cli-statusline](https://github.com/AndyAWD/antigravity-cli-statusline) - Cross-platform statusline skill showing API quota, token usage, Git branch, and system resources.
+- [agy-plugins](https://github.com/kadaliao/agy-plugins) - Three plugins: a two-row statusline with git, context, cache, speed and quota; `peek` and `open-file`, a herdr/tmux preview pane that shows the images the agent views and follows the files it edits.
